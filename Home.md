@@ -1,28 +1,4 @@
 # N Puzzle Challenge
-
-Visit the repository wiki to get the latest documentation and usage.
-
-* https://github.com/mhoglan/nPuzzleChallenge/wiki
-
-No need to build the repository, a Docker container is available.
-
-## Quick Start
-
-```
-docker pull docker.io/mhoglan/npuzzlechallenge
-docker run -d --name npuzzlechallenge -p 8080:8080 -p 8081:8081 mhoglan/npuzzlechallenge
-```
-
-Puzzle challenge server is now available for interaction via port 8080.  
-
-API usage and interaction detailed in the wiki.
-
-Browse the server to get started 
-
-```
-http://localhost:8080/
-```
-
 ## Overview
 
 The N-Puzzle represents a square puzzle consisting of squares which start out in a random order and can be moved around to be arranged into a solution.  
