@@ -9,34 +9,6 @@ Puzzles are the individual puzzles that can be solved.  Each is specified with a
 
 Challenges are instances of puzzles.  There can be multiple instances of the same puzzle being solved.  Each challenge tracks the state (board and pieces) of the puzzle separately.
 
-### Puzzles API
-
-#### `GET puzzles`
-
-JSON view of all puzzles
-
-#### `GET puzzles/view`
-
-TEXT view of all puzzles
-
-#### `GET puzzles/{puzzleId}`
-
-JSON view of specific puzzle 
-
-#### `GET puzzles/{ puzzleId }/view`
-
-TEXT view of specific puzzle
-
-#### `GET puzzles/{ puzzleId }/viewimage`
-
-PNG view of specific puzzle
-
-Query parameters:
-
-* `label=true` 
-
-Specifying the `label=true` query parameter will have the squares and edges labeled with their identifiers in the image output
-
 ### Challenges API
 
 The actions represent operations that can be done on the puzzle.  Some puzzles may not be able to be solved without certain actions.
