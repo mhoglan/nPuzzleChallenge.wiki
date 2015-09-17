@@ -28,7 +28,7 @@ When trying to find the solution state, it is easier to figure out when you do n
 Edges do not have to be unique, there could be repeated edges which means there are multiple matches.  
 
 ### piece matcher
-It could be useful to have an utility which can match edges to pieces.  Given a list of edges determine if the piece contains those edges in some orientation.  Think about how to make a mask (with wildcard edges).
+It could be useful to have an utility which can match edges to pieces.  Given a list of edges determine if the piece contains those edges in some orientation.  Think about how to make a mask (with wildcard edges).  The JSON view of the challenge can be useful to interact with for getting a representation.
 
 ### solution choice
 Each puzzle usually has solution states in a multiples of 4 since the whole puzzle can be rotated for each solution state.  The solution state with Square A at `[ 0, 0 ]` and Edge 1 in the `[ N ]` orientation will be considered the desired solution state. 
