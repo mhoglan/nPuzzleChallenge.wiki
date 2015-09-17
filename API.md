@@ -27,7 +27,7 @@ JSON view of specific puzzle
 
 TEXT view of specific puzzle
 
-#### `GET puzzles/{ puzzleId }/viewImage`
+#### `GET puzzles/{ puzzleId }/viewimage`
 
 PNG view of specific puzzle
 
@@ -74,7 +74,7 @@ JSON view of current state of the challenge
 
 TEXT view of current state of the challenge
 
-#### `GET challenges/{ challengeId }/viewImage`
+#### `GET challenges/{ challengeId }/viewimage`
 
 PNG of current state of the challenge
 
