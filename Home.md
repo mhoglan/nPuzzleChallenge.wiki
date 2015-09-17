@@ -88,5 +88,5 @@ or
 * ROTATE(A,3)
 * SWAP(C, B)
 
-Refer to the API for specific actions and their parameters.
+Refer to the [API](https://github.com/mhoglan/nPuzzleChallenge/wiki/API) for specific actions and their parameters.
 
