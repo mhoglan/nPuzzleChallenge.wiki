@@ -1,4 +1,5 @@
 * [Home](Home)
+* [Running](Running)
 * [Starting Off](Starting Off)
 * [Puzzles](Puzzles)
 * [API](API)
