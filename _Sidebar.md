@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Starting Off](Starting Off)
+* [Puzzles](Puzzles)
 * [API](API)
 * [Hints](Hints)
 * [Example](Example)
