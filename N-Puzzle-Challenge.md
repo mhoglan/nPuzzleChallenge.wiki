@@ -1,4 +1,3 @@
-# N Puzzle Challenge
 ## Overview
 
 The N-Puzzle represents a square puzzle consisting of squares which start out in a random order and can be moved around to be arranged into a solution.  
